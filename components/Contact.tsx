@@ -243,9 +243,15 @@ export default function Contact() {
               <div>
                 <h4>{t.contact.info.officeTitle}</h4>
                 <p>
-                  {t.contact.info.officeAddress1}
-                  <br />
-                  {t.contact.info.officeAddress2}
+                  <a
+                    href={SITE_CONFIG.location.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {t.contact.info.officeAddress1}
+                    <br />
+                    {t.contact.info.officeAddress2}
+                  </a>
                 </p>
               </div>
             </div>
@@ -281,8 +287,8 @@ export default function Contact() {
             <div className="contact-info-card contact-map-card">
               <div className="contact-map-embed">
                 <iframe
-                  title="BABA Builders Location – Dharan Road, Sunsari, Nepal"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28580.5!2d87.2833!3d26.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ef6c0b0d0e7b75%3A0x0!2sDharan%20Road%2C%20Sunsari!5e0!3m2!1sen!2snp!4v1700000000000"
+                  title={`BABA Builders Location – ${SITE_CONFIG.location.fullAddress}`}
+                  src={SITE_CONFIG.location.mapEmbedUrl}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

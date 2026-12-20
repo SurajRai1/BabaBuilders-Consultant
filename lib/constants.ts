@@ -15,10 +15,15 @@ export const SITE_CONFIG = {
     city: 'Sunsari',
     province: 'Koshi Province',
     country: 'Nepal',
-    addressLine1: 'Dharan Road, Sunsari',
-    addressLine2: 'Koshi Province, Nepal',
-    fullAddress: 'Dharan Road, Sunsari, Koshi Province, Nepal',
-    coordinates: "26° 39' N / 87° 20' E",
+    addressLine1: 'Itahari-5, Pachrukhi, Mahendra Highway',
+    addressLine2: 'Sunsari, Koshi Province 56705, Nepal',
+    fullAddress:
+      'Itahari-5, Pachrukhi, Mahendra Highway, Sunsari, Koshi Province 56705, Nepal',
+    coordinates: `26° 40' 09.6" N / 87° 15' 05.8" E`,
+    mapEmbedUrl:
+      'https://www.google.com/maps?q=26.669341,87.251603&hl=en&z=17&output=embed',
+    mapUrl:
+      "https://www.google.com/maps/place/26%C2%B040'09.6%22N+87%C2%B015'05.8%22E/@26.6693206,87.2515926,49m/data=!3m1!1e3!4m4!3m3!8m2!3d26.669341!4d87.251603?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     since: '2022',
   },
   contact: {
