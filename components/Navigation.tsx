@@ -138,6 +138,13 @@ export default function Navigation() {
                       {SITE_CONFIG.contact.phone}
                     </a>
                     <br />
+                    <a
+                      href={`tel:${SITE_CONFIG.contact.secondaryPhoneTel}`}
+                      className="deso-contact-link"
+                    >
+                      {SITE_CONFIG.contact.secondaryPhone}
+                    </a>
+                    <br />
                     <a href={`mailto:${SITE_CONFIG.contact.email}`} className="deso-contact-link">
                       {SITE_CONFIG.contact.email}
                     </a>

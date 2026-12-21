@@ -27,10 +27,12 @@ export const SITE_CONFIG = {
     since: '2022',
   },
   contact: {
-    phone: '+977 980-0000000',
-    phoneTel: '+9779800000000',
+    phone: '+977 9801994333',
+    phoneTel: '+9779801994333',
+    secondaryPhone: '+977 9800970382',
+    secondaryPhoneTel: '+9779800970382',
     email: 'hello@bababuilders.com',
-    hours: 'Mon – Sat, 9AM – 6PM',
+    hours: 'Mon – Sat, 9AM – 4PM',
     responseNotice: 'We respond within 24 hours',
   },
   socials: {

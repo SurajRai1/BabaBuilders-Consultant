@@ -265,6 +265,10 @@ export default function Contact() {
                 <p>
                   <a href={`tel:${SITE_CONFIG.contact.phoneTel}`}>{SITE_CONFIG.contact.phone}</a>
                   <br />
+                  <a href={`tel:${SITE_CONFIG.contact.secondaryPhoneTel}`}>
+                    {SITE_CONFIG.contact.secondaryPhone}
+                  </a>
+                  <br />
                   <span>{t.contact.info.callHours}</span>
                 </p>
               </div>
