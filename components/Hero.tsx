@@ -6,7 +6,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { SITE_CONFIG } from '@/lib/constants';
 
 const images = {
-  hero: '/images/hero.png',
+  hero: '/images/hero.webp',
 };
 
 export default function Hero() {

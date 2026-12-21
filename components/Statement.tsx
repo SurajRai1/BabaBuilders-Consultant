@@ -135,7 +135,11 @@ export default function Statement() {
           </div>
         </div>
         <div ref={imageRef} className="statement-image">
-          <img src={images.interior} alt="Bright, thoughtfully designed interior" />
+          <img
+            src={images.interior}
+            alt="Modern sunlit residential interior design by BABA Builders & Consultant in Sunsari, Nepal"
+            loading="lazy"
+          />
           <div ref={maskRef} className="statement-image-mask" />
         </div>
       </div>

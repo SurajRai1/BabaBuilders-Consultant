@@ -88,6 +88,15 @@ export interface Translations {
     button: string;
     note: string;
   };
+  faq: {
+    kicker: string;
+    headingLine1: string;
+    headingLine2: string;
+    items: {
+      question: string;
+      answer: string;
+    }[];
+  };
   contact: {
     kicker: string;
     headingLine1: string;
@@ -251,7 +260,7 @@ export const translations: Record<Language, Translations> = {
             'Thoughtful spaces sculpted around sunlight, ventilation, and contemporary living. Photorealistic 3D exterior elevations and interior floor plans let you walk through and refine every space before the first brick is laid.',
           tag: '3D & Engineering',
           cta: 'Explore 3D Design',
-          image: '/images/project-modern-1.png',
+          image: '/images/project-modern-1.webp',
         },
         {
           number: '03',
@@ -277,25 +286,25 @@ export const translations: Record<Language, Translations> = {
         {
           title: 'The Courtyard Residence',
           category: 'Residential / New Build',
-          image: '/images/project-modern-1.png',
+          image: '/images/project-modern-1.webp',
           size: 'large',
         },
         {
           title: 'A Quiet Modern Home',
           category: 'Residential / Design',
-          image: '/images/project-modern-2.png',
+          image: '/images/project-modern-2.webp',
           size: 'small',
         },
         {
           title: 'Crafted From The Ground Up',
           category: 'Construction / Supervision',
-          image: '/images/project-modern-3.png',
+          image: '/images/project-modern-3.webp',
           size: 'small',
         },
         {
           title: 'Light, Space & Belonging',
           category: 'Residential / Architecture',
-          image: '/images/project-villa.png',
+          image: '/images/project-villa.webp',
           size: 'large',
         },
       ],
@@ -313,6 +322,43 @@ export const translations: Record<Language, Translations> = {
       body: "Whether it's a new home from the ground up, a renovation, or guidance through a build you're managing yourself, we're here to help at every step.",
       button: 'Start a conversation',
       note: 'Your project begins with a clear conversation. No commitment, no pressure — just the right first step.',
+    },
+    faq: {
+      kicker: 'Common Questions',
+      headingLine1: 'Clear answers',
+      headingLine2: 'before you build.',
+      items: [
+        {
+          question: 'How does the naksha pass process work in Itahari, Sunsari?',
+          answer:
+            'It begins with a site measurement and setback check based on local municipal bylaws. We then prepare code-aligned architectural, structural, plumbing, and electrical drawings, assemble the required file documents, and guide you through municipality submission and revisions until approval.',
+        },
+        {
+          question: 'What documents are required for building permit approval?',
+          answer:
+            'Typically you need the land ownership certificate (lalpurja), citizenship copy, latest land tax receipt (malpot rasid), trace map (napi naksa), and engineer-signed architectural and structural drawings. Exact checklists vary by ward and building type, which we verify during your consultation.',
+        },
+        {
+          question: 'How much does it cost to build a house in Itahari, Nepal?',
+          answer:
+            'Total house construction cost depends on built-up area, number of storeys, soil and foundation design, structural requirements, and finishing quality. Once we review your land and drawings, we prepare a transparent Bill of Quantities (BOQ) and cost estimate tailored to your budget.',
+        },
+        {
+          question: 'What services does BABA Builders & Consultant offer?',
+          answer:
+            'We provide municipal naksha pass and legal clearance, custom 2D floor plans and 3D exterior elevations, structural engineering, BOQ estimation, on-site construction supervision, turnkey building, and renovation advisory.',
+        },
+        {
+          question: 'Which areas do you serve outside Itahari?',
+          answer:
+            'Our office is located at Itahari-5, Pachrukhi (Mahendra Highway), Sunsari. We also serve clients across Dharan, Inaruwa, Biratnagar, Morang, and neighboring areas of Koshi Province.',
+        },
+        {
+          question: 'What are your office hours and how can we reach you?',
+          answer:
+            'Our office is open Monday to Saturday from 9:00 AM to 4:00 PM. You can call us on +977 9801994333 or +977 9800970382, email bababuildersandconsultant@gmail.com, or visit us at Itahari-5, Pachrukhi.',
+        },
+      ],
     },
     contact: {
       kicker: 'Get in Touch',
@@ -504,7 +550,7 @@ export const translations: Record<Language, Translations> = {
             'घामको प्रकाश, हावाको बहाव र आधुनिक जीवनशैलीलाई ध्यानमा राखेर डिजाइन गरिएका स्थानहरू। फोटो-रियालिस्टिक थ्रीडी इलिभेसन र आन्तरिक फ्लोर प्लानहरूले पहिलो इँटा राख्नुअगावै तपाईंलाई हरेक कोठा प्रत्यक्ष अनुभव गर्न दिन्छ।',
           tag: 'थ्रीडी र इन्जिनियरिङ',
           cta: 'थ्रीडी डिजाइन हेर्नुहोस्',
-          image: '/images/project-modern-1.png',
+          image: '/images/project-modern-1.webp',
         },
         {
           number: '०३',
@@ -530,25 +576,25 @@ export const translations: Record<Language, Translations> = {
         {
           title: 'द कोर्टयार्ड रेसिडेन्स',
           category: 'आवासीय / नयाँ निर्माण',
-          image: '/images/project-modern-1.png',
+          image: '/images/project-modern-1.webp',
           size: 'large',
         },
         {
           title: 'शान्त आधुनिक घर',
           category: 'आवासीय / डिजाइन',
-          image: '/images/project-modern-2.png',
+          image: '/images/project-modern-2.webp',
           size: 'small',
         },
         {
           title: 'जगैदेखि निर्मित',
           category: 'निर्माण / सुपरिवेक्षण',
-          image: '/images/project-modern-3.png',
+          image: '/images/project-modern-3.webp',
           size: 'small',
         },
         {
           title: 'उज्यालो, खुलापन र अपनत्व',
           category: 'आवासीय / वास्तुकला',
-          image: '/images/project-villa.png',
+          image: '/images/project-villa.webp',
           size: 'large',
         },
       ],
@@ -566,6 +612,43 @@ export const translations: Record<Language, Translations> = {
       body: 'जगैदेखि नयाँ घर निर्माण होस्, पुनर्निर्माण होस् वा तपाईं आफैंले गरिरहेको निर्माणमा प्राविधिक सल्लाह — हामी हरेक पाइलामा साथ दिन तयार छौं।',
       button: 'कुराकानी सुरु गर्नुहोस्',
       note: 'तपाईंको परियोजना एउटा स्पष्ट कुराकानीबाट सुरु हुन्छ। कुनै बाध्यता छैन, कुनै दबाब छैन — केवल सही पहिलो पाइला।',
+    },
+    faq: {
+      kicker: 'सामान्य प्रश्नहरू',
+      headingLine1: 'निर्माण सुरु गर्नुअघि',
+      headingLine2: 'स्पष्ट जवाफहरू।',
+      items: [
+        {
+          question: 'इटहरी, सुनसरीमा नक्सा पास प्रक्रिया कसरी हुन्छ?',
+          answer:
+            'सबैभन्दा पहिले जग्गाको नापजाँच र स्थानीय मापदण्डअनुसार सेटब्याक जाँच गरिन्छ। त्यसपछि आर्किटेक्चरल, स्ट्रक्चरल, प्लम्बिङ तथा इलेक्ट्रिकल नक्सा तयार पारी आवश्यक कागजातसहित नगरपालिकामा पेश र स्वीकृति प्रक्रियामा पूर्ण मार्गदर्शन गरिन्छ।',
+        },
+        {
+          question: 'नक्सा पासका लागि कुन-कुन कागजात चाहिन्छन्?',
+          answer:
+            'सामान्यतया लालपुर्जा, नागरिकताको प्रतिलिपि, चालु आर्थिक वर्षको मालपोत रसिद, नापी नक्सा (ट्रेस), र इन्जिनियरद्वारा प्रमाणित नक्सा तथा स्ट्रक्चरल ड्राइङ चाहिन्छन्। वडा र भवनको प्रकारअनुसार आवश्यक विवरण हामी परामर्शमै प्रष्ट पारिदिन्छौं।',
+        },
+        {
+          question: 'इटहरीमा घर निर्माण गर्न कति खर्च लाग्छ?',
+          answer:
+            'कुल खर्च घरको क्षेत्रफल, तलाको संख्या, माटो तथा जगको अवस्था, संरचनात्मक डिजाइन र फिनिसिङको स्तरअनुसार फरक हुन्छ। तपाईंको जग्गा र नक्सा हेरेपछि हामी बजेटअनुसार स्पष्ट अनुमान (BOQ) तयार पारिदिन्छौं।',
+        },
+        {
+          question: 'बाबा बिल्डर्स एण्ड कन्सल्टेन्टले के-के सेवा दिन्छ?',
+          answer:
+            'हामी नगरपालिका नक्सा पास, २डी फ्लोर प्लान र ३डी इलिभेसन डिजाइन, स्ट्रक्चरल इन्जिनियरिङ, लागत अनुमान, साइट सुपरिवेक्षण, टर्नकी घर निर्माण र पुनर्निर्माण परामर्श सेवा प्रदान गर्छौं।',
+        },
+        {
+          question: 'तपाईंहरूले इटहरीबाहेक कुन-कुन क्षेत्रमा सेवा दिनुहुन्छ?',
+          answer:
+            'हाम्रो कार्यालय इटहरी-५, पचरुखी (महेन्द्र राजमार्ग), सुनसरीमा छ। हामी इटहरीसहित धरान, इनरुवा, विराटनगर, मोरङ र कोशी प्रदेशका आसपासका क्षेत्रहरूमा सेवा प्रदान गर्छौं।',
+        },
+        {
+          question: 'कार्यालय समय र सम्पर्क विवरण के हो?',
+          answer:
+            'हाम्रो कार्यालय सोमबारदेखि शनिबार बिहान ९:०० बजेदेखि दिउँसो ४:०० बजेसम्म खुला रहन्छ। +९७७ ९८०१९९४३३३ वा +९७७ ९८००९७०३८२ मा फोन गर्न, bababuildersandconsultant@gmail.com मा इमेल गर्न, वा इटहरी-५, पचरुखीस्थित कार्यालयमा आउन सक्नुहुन्छ।',
+        },
+      ],
     },
     contact: {
       kicker: 'सम्पर्कमा रहनुहोस्',

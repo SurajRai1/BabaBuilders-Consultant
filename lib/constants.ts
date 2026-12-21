@@ -131,7 +131,7 @@ export const SERVICES_DATA = [
       'Thoughtful spaces sculpted around sunlight, ventilation, and contemporary living. Photorealistic 3D exterior elevations and interior floor plans let you walk through and refine every space before the first brick is laid.',
     tag: '3D & Engineering',
     cta: 'Explore 3D Design',
-    image: '/images/project-modern-1.png',
+    image: '/images/project-modern-1.webp',
   },
   {
     number: '03',
@@ -152,25 +152,25 @@ export const PROJECTS_DATA = [
   {
     title: 'The Courtyard Residence',
     category: 'Residential / New Build',
-    image: '/images/project-modern-1.png',
+    image: '/images/project-modern-1.webp',
     size: 'large',
   },
   {
     title: 'A Quiet Modern Home',
     category: 'Residential / Design',
-    image: '/images/project-modern-2.png',
+    image: '/images/project-modern-2.webp',
     size: 'small',
   },
   {
     title: 'Crafted From The Ground Up',
     category: 'Construction / Supervision',
-    image: '/images/project-modern-3.png',
+    image: '/images/project-modern-3.webp',
     size: 'small',
   },
   {
     title: 'Light, Space & Belonging',
     category: 'Residential / Architecture',
-    image: '/images/project-villa.png',
+    image: '/images/project-villa.webp',
     size: 'large',
   },
 ] as const;

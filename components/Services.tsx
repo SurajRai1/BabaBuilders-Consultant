@@ -287,7 +287,7 @@ export default function Services() {
                     imgRefs.current[index] = el;
                   }}
                   src={item.image}
-                  alt={item.title}
+                  alt={`${item.title} — ${item.subtitle} in Itahari, Sunsari`}
                   className="services-media-img"
                   loading={index === 0 ? 'eager' : 'lazy'}
                 />
@@ -336,7 +336,7 @@ export default function Services() {
             <div key={`mob-${index}`} className="services-mobile-card">
               <img
                 src={item.image}
-                alt={item.title}
+                alt={`${item.title} — ${item.subtitle} by BABA Builders in Sunsari`}
                 className="services-mobile-img"
                 loading="lazy"
               />

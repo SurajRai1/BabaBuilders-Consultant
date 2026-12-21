@@ -5,7 +5,7 @@ import { ChevronRight } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 
 const images = {
-  process: '/images/project-villa.png',
+  process: '/images/project-villa.webp',
 };
 
 export default function About() {
@@ -126,7 +126,7 @@ export default function About() {
         <div ref={imageRef} className="about-image-wrap">
           <img
             src={images.process}
-            alt="BABA Builders architectural process"
+            alt="Modern residential house designed and built by BABA Builders & Consultant in Itahari, Sunsari"
           />
           <div ref={maskRef} className="about-image-mask" />
           <div className="about-caption">

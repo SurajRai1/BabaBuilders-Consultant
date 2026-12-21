@@ -5,7 +5,7 @@ import { ArrowUpRight, Heart } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 
 const images = {
-  cta: '/images/hero.png',
+  cta: '/images/hero.webp',
 };
 
 export default function CTA() {

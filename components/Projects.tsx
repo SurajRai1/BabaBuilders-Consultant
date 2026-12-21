@@ -116,7 +116,11 @@ export default function Projects() {
         <div ref={gridRef} className="projects-grid">
           {t.projects.items.map((project, i) => (
             <div key={`project-${i}`} className={`project-card project-${project.size}`}>
-              <img src={project.image} alt={project.title} />
+              <img
+                src={project.image}
+                alt={`${project.title} — ${project.category} by BABA Builders in Itahari, Sunsari`}
+                loading="lazy"
+              />
               <div className="project-card-overlay" />
               <div className="project-card-mask" />
               <div className="project-card-info">
