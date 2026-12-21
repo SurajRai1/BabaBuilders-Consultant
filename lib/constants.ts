@@ -31,7 +31,7 @@ export const SITE_CONFIG = {
     phoneTel: '+9779801994333',
     secondaryPhone: '+977 9800970382',
     secondaryPhoneTel: '+9779800970382',
-    email: 'hello@bababuilders.com',
+    email: 'bababuildersandconsultant@gmail.com',
     hours: 'Mon – Sat, 9AM – 4PM',
     responseNotice: 'We respond within 24 hours',
   },
